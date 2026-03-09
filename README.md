@@ -1,2 +1,2 @@
 # MAKE-QR
-this is  contain the my project "CREATE QR"
+this is my project  "CREATE QR"
