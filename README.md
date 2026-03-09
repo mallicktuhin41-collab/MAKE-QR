@@ -1,2 +1,2 @@
 # MAKE-QR
-this is my project  "CREATE QR"
+this is my  first project  "CREATE QR"
